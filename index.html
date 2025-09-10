@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOMA Vocational Training Centre</title>
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .logo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 10px auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px 20px;
+      background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+    }
+
+    .hero h2 {
+      margin-bottom: 10px;
+      font-size: 30px;
+      color: #004d40;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 20px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #004d40;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #00796b;
+    }
+
+    /* Image Rotator */
+    .slider-wrapper {
+      display: flex;
+      justify-content: center;
+      margin: 40px 0;
+    }
+
+    .slider-container {
+      width: 90%;
+      max-width: 900px;
+      height: 400px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      position: relative;
+    }
+
+    .slider-container img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slider-container img.active {
+      opacity: 1;
+      z-index: 2;
+    }
+
+    /* Floating Social Media */
+    .social-floating {
+      position: fixed;
+      top: 40%;
+      right: 0;
+      transform: translateY(-50%);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .social-floating a {
+      background: #004d40;
+      color: white;
+      padding: 12px;
+      text-align: center;
+      font-size: 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .social-floating a:hover {
+      background: #00796b;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .footer-socials {
+      margin: 15px 0;
+    }
+
+    .footer-socials a {
+      color: white;
+      margin: 0 10px;
+      font-size: 22px;
+      transition: color 0.3s;
+    }
+
+    .footer-socials a:hover {
+      color: #00d1b2;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .slider-container {
+        height: 250px;
+      }
+      .slider-container img {
+        height: 250px;
+      }
+      .social-floating {
+        flex-direction: row;
+        bottom: 0;
+        right: 0;
+        top: auto;
+      }
+      .social-floating a {
+        padding: 10px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <img src="logo.jpg" alt="GOMA Logo" class="logo" />
+
+  <!-- Header -->
+  <header>
+    <h1>GOMA VOCATIONAL TRAINING CENTRE</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#courses">Courses</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="application.html">Apply With Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Quality, Unique and Affordable Training</h2>
+    <p>Join us today at GOMA Vocational Training Centre and develop your skills in Engineering, Business, and Technology. Our programs are examined by NITA. Certificate and Artisan levels available. <strong>Intake is ongoing – Apply Now!</strong></p>
+    <a class="btn" href="application.html">Apply With Us</a>
+  </section>
+
+  <!-- Image Rotator -->
+  <div class="slider-wrapper">
+    <div class="slider-container">
+      <img src="i11.jpg" class="active" alt="Training 1">
+      <img src="i12.jpg" alt="Training 2">
+      <img src="i13.jpg" alt="Training 3">
+      <img src="i16.jpg" alt="Training 2">
+      <img src="i18.jpg" alt="Training 3">
+      <img src="i17.jpg" class="active" alt="Training 1">
+      <img src="i19.jpg" alt="Training 2">
+      <img src="i21.jpg" alt="Training 3">
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" style="padding:40px; text-align:center;">
+    <h2>About Us</h2>
+    <p>GOMA Vocational Training Centre is fast emerging as a leading technical and vocational institution. We are located in Migori Town, Kamadaga Centre – Oruba Kogenya – Nyangubo Road. We are committed to equipping trainees with the skills and knowledge needed to succeed in today’s world.</p>
+    <h3>Our Vision</h3>
+    <p>To be a Unique Leading Institution in Providing Quality Professional & Technical Education.</p>
+    <h3>Our Mission</h3>
+    <p>To Produce Efficient, Qualified & Innovative Technicians and Professionals at Affordable Cost.</p>
+    <h3>Our Values</h3>
+    <p>Transparency, Professionalism, Integrity, Innovation and Accountability.</p>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" style="padding:40px; background:#f1f1f1; text-align:center;">
+    <h2>Our Courses</h2>
+    <p>We offer Engineering, Business and Technological courses examined by NITA.</p>
+    <ul style="list-style:none; padding:0; font-size:18px;">
+      <li>• Electrical Installation</li>
+      <li>• Welding and Fabrication</li>
+      <li>• Motor Vehicle Mechanics</li>
+      <li>• Plumbing</li>
+      <li>• Garments Digital Branding</li>
+      <li>• Graphics & Design</li>
+      <li>• CCTV Installation</li>
+      <li>• Online Marketing</li>
+      <li>• Entrepreneurship</li>
+    </ul>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" style="padding:40px; text-align:center;">
+    <h2>Gallery</h2>
+    <p>Snapshots of our training sessions and student activities.</p>
+    <img src="i12.jpg" width="200" height="150" alt="Gallery1" />
+    <img src="i19.jpg" width="200" height="150" alt="Gallery2" />
+    <img src="i4.jpg" width="200" height="150" alt="Gallery3" />
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="padding:40px; background:#f1f1f1; text-align:center;">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Migori Town, Kamadaga Centre – Oruba Kogenya – Nyangubo Road</p>
+    <p>📞 Phone: 0796834440 / 0734276444</p>
+    <p>✉️ Email: gomavocationalcentre@gmail.com/p>
+  </section>
+
+  <!-- Floating Social Media -->
+  <div class="social-floating">
+    <a href="https://wa.me/254796834440" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://facebook.com/gomacollege" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://tiktok.com/@gomacollege" target="_blank"><i class="fab fa-tiktok"></i></a>
+    <a href="https://instagram.com/gomacollege" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 GOMA Vocational Training Centre | All Rights Reserved</p>
+    <div class="footer-socials">
+      <a href="https://facebook.com/gomacollege" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://tiktok.com/@gomacollege" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://instagram.com/gomacollege" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/254796834440" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </footer>
+
+  <!-- JavaScript Rotator -->
+  <script>
+    const images = document.querySelectorAll('.slider-container img');
+    let currentIndex = 0;
+    setInterval(() => {
+      images[currentIndex].classList.remove('active');
+      currentIndex = (currentIndex + 1) % images.length;
+      images[currentIndex].classList.add('active');
+    }, 4000);
+  </script>
+
+</body>
+</html>
